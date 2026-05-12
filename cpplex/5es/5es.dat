@@ -1,0 +1,20 @@
+/*********************************************
+ * OPL 22.1.0.0 Data
+ * Author: Ilaria
+ * Creation Date: 15 nov 2022 at 17:52:40
+ *********************************************/
+
+stabilimenti1={"A", "B"};
+stabilimenti2={"C", "D"};
+
+modelli1={"berline3", "berline5"};
+modelli2={"station-wagon", "monovolume"};
+
+capacita=[300 220 320 200];
+cAttivazione=[250 200 300 230];
+cUnitario=[11 12 14 13]; //in migliaia di €
+pVendita=[14 16 18 17]; //in migliaia di €
+
+BUDGET=500;
+RICHIESTAmin=50;
+
